@@ -1,20 +1,20 @@
 {
-  "name": "certbot_dns_cpanel",
-  "package": "certbot-dns-cpanel",
-  "version": "1.0.0",
-  "title": "مكتبة certbot_dns_cpanel — مكتبة certbot_dns_cpanel للغة APL للغة APL",
-  "description": "مكتبة certbot_dns_cpanel للغة APL. كلمات عربية للغة APL تلف حزمة certbot_dns_cpanel.",
-  "entry": "certbot_dns_cpanel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "certbot-dns-cpanel"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "certbot_dns_cpanel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-certbot_dns_cpanel"
+ "name": "certbot_dns_cpanel",
+ "package": "certbot-dns-cpanel",
+ "version": "1.0.0",
+ "title": "مكتبة certbot_dns_cpanel للغة APL",
+ "description": "مكتبة certbot_dns_cpanel للغة APL. كلمات عربية للغة APL تلف حزمة certbot_dns_cpanel.",
+ "entry": "certbot_dns_cpanel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "certbot-dns-cpanel"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "certbot_dns_cpanel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-certbot_dns_cpanel"
 }
